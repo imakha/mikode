@@ -6,7 +6,7 @@ network calls and no agent wiring.
 ## Stack
 
 Electron 32, electron-vite, electron-builder, TypeScript (strict), React 18,
-Vite 6, Zustand, Tailwind CSS, pnpm workspaces, ESLint, Prettier, Vitest.
+Vite 6, Zustand, Tailwind CSS, pnpm workspaces, ESLint, Prettier, Vitest and Playwright (Electron smoke).
 
 ## Commands
 
@@ -16,6 +16,7 @@ pnpm dev        # electron-vite dev window
 pnpm lint
 pnpm typecheck
 pnpm test
+pnpm test:e2e   # Playwright Electron smoke test
 pnpm build      # compile + electron-builder --dir
 pnpm format
 ```

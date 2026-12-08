@@ -41,3 +41,6 @@ jobs:
 
       - name: Build
         run: pnpm build
+
+      - name: E2E smoke
+        run: pnpm test:e2e
