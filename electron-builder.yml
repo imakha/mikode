@@ -1,0 +1,20 @@
+appId: com.mikode.desktop
+productName: MIKOde
+directories:
+  output: release
+files:
+  - out/**/*
+  - package.json
+asar: true
+mac:
+  category: public.app-category.developer-tools
+  target:
+    - target: dmg
+      arch:
+        - arm64
+  minimumSystemVersion: '12.0'
+  hardenedRuntime: false
+  gatekeeperAssess: false
+  identity: null
+dmg:
+  title: MIKOde

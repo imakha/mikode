@@ -1,0 +1,14 @@
+node_modules/
+out/
+release/
+dist/
+coverage/
+*.tsbuildinfo
+.eslintcache
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+build/
+.vite/
