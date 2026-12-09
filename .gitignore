@@ -12,3 +12,6 @@ coverage/
 !.env.example
 build/
 .vite/
+test-results/
+playwright-report/
+blob-report/
