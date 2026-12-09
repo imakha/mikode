@@ -14,7 +14,7 @@ export function ChatZone({ className = '' }: { className?: string }) {
         </div>
         <p className="text-sm text-foreground">Chat will appear here</p>
         <p className="max-w-sm text-xs leading-relaxed text-muted">
-          The conversation surface is intentionally empty in Phase 2.
+          Agent chat arrives in Phase 6.
         </p>
       </div>
 

@@ -44,6 +44,7 @@ export default defineConfig({
   },
   preload: {
     plugins: [externalizeDepsPlugin()],
+    resolve: { alias: sharedAlias },
     build: {
       outDir: resolve(__dirname, 'out/preload'),
       rollupOptions: {

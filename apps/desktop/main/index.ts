@@ -1,9 +1,11 @@
 import { app, BrowserWindow } from 'electron';
 import { installCsp } from './csp';
+import { registerWorkspaceIpc } from './ipc/workspace';
 import { createMainWindow } from './windows';
 
 void app.whenReady().then(() => {
   installCsp();
+  registerWorkspaceIpc();
   createMainWindow();
 
   app.on('activate', () => {

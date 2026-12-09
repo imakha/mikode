@@ -1,7 +1,8 @@
 # MIKOde
 
-macOS desktop shell for a coding agent. Phase 2 adds the static three-zone UI
-shell: no AI, no IPC, no network calls and no agent wiring.
+macOS desktop shell for a coding agent. Phase 3 adds a read-only workspace:
+open a folder, browse the file tree and preview files. No writes, no processes,
+no AI and no network calls.
 
 ## Stack
 
@@ -24,16 +25,17 @@ pnpm format
 ## Layout
 
 - `apps/desktop` — Electron main process and preload.
-- `apps/renderer` — React renderer with sidebar / chat / main zones.
+- `apps/renderer` — React renderer with sidebar, chat, workspace and settings.
 - `packages/shared` — `AgentEvent` / `AgentController` contract and IPC channel names.
 - `packages/agent-core` — pure agent logic; currently only `MockAgent`.
-- `tests/e2e` — Playwright Electron smoke test.
+- `apps/desktop/main/services` — read-only WorkspaceService with path sandboxing.
+- `tests/e2e` — Playwright Electron smoke test (workspace via `MIKODE_TEST_WORKSPACE`).
 - `docs/ADR` — architecture decision records.
 
 ## Security baseline
 
 `contextIsolation: true`, `sandbox: true`, `nodeIntegration: false`, a strict
 Content-Security-Policy header/meta, denied window creation and denied external
-navigation. The preload bridge is intentionally empty in Phase 2.
+navigation. The preload bridge exposes only `window.mikode.workspace` (open/list/read).
 
 Minimum macOS: 12.0.

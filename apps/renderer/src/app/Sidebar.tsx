@@ -21,7 +21,7 @@ export function Sidebar() {
         </span>
         <div className="leading-tight">
           <div className="text-sm font-semibold text-foreground">MIKOde</div>
-          <div className="text-[10px] uppercase tracking-[0.18em] text-muted">Phase 2</div>
+          <div className="text-[10px] uppercase tracking-[0.18em] text-muted">Phase 3</div>
         </div>
       </div>
 

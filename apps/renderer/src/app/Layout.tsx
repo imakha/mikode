@@ -17,11 +17,10 @@ export function Layout() {
         <div className="flex min-h-0 flex-1">
           {activeSection === 'settings' ? (
             <SettingsZone />
+          ) : activeSection === 'files' ? (
+            <MainZone />
           ) : (
-            <>
-              <ChatZone className="flex-1" />
-              {activeSection === 'files' && <MainZone />}
-            </>
+            <ChatZone className="flex-1" />
           )}
         </div>
         <StatusBar />
